@@ -16,6 +16,9 @@
   - [Browcall CLI Guide](browcall-cli-guide.md)
   - [Mcp Config](mcp.md)
 
+- Privacy & Security
+  - [Privacy](PRIVACY.md)
+
 ---
 
 - Tiếng Việt
